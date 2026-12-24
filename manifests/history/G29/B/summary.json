@@ -1,0 +1,33 @@
+{
+  "finished": "2026-12-19T10:42:37+08:00",
+  "plan": "847df23b3c8ea7412bc1c0ece9636e8635d0f271b8d4a15880d7da0f9b325a20",
+  "epoch": 20,
+  "step": 2500,
+  "covered": 2000,
+  "snapshots": [
+    {
+      "epoch": 12,
+      "step": 1500,
+      "file": "ema_012.pt",
+      "sha256": "02f41319ffada62b7a9c288b85f4478afd84dfeb8bc8147d489a2e393f73eee1"
+    },
+    {
+      "epoch": 16,
+      "step": 2000,
+      "file": "ema_016.pt",
+      "sha256": "d19537506bb15063f2f44c1bf12d5ca4823205cb5af98854442964d85a8a002d"
+    },
+    {
+      "epoch": 20,
+      "step": 2500,
+      "file": "ema_020.pt",
+      "sha256": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d"
+    }
+  ],
+  "best_epoch": 20,
+  "best_sha256": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d",
+  "selection": "Precommitted EMA 20, no validation or score selection",
+  "full": "fe40da7e11547c2cdad336b634b3d7943a2489dbd85d4a4a671449b07f50a6ab",
+  "validation": false,
+  "submitted": false
+}

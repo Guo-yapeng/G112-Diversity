@@ -1,0 +1,8 @@
+{
+  "tag": "best",
+  "epoch": 70,
+  "step": 5880,
+  "sha256": "061f22297455b8e3c2cdae9262f0f8d101dea96901d09495e762508d0d7a9d0b",
+  "signature": "899af5160a327dfba7af34199a463bd253619c7828e615ca39f512e749071550",
+  "run": "/root/autodl-tmp/ML_test/v2_workspace/pretrained2/dfinel_v2_s2_fast_f0_1217_a/S03"
+}

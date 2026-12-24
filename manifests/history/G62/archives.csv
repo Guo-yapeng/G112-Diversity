@@ -1,0 +1,3 @@
+﻿split,tag,arm,path,images,rows,changed_images,changed_scores,by_class,sha256,v2,raw,ap75
+val,G62-Foreground,expert,/root/v2_g62_1220_a/validation/G62-Foreground/results.zip,667,66700,652,8112,3068|91|1488|285|804|383|683|0|955|243|112|0,0b1252e0aadee872144902241999fdd90f97d5e5886d9ee5cb1a9b7378209d48,45.02356617030589,44.889562706354994,47.72334379031194
+test,G62-Foreground,expert,/root/autodl-tmp/ML_test/submissions/v2_g62_1220/G62-Foreground/results.zip,1000,100000,970,7828,2288|19|1857|183|612|250|1042|0|1140|182|255|0,73a7b9b878500c2aff72488f68c421b7fc3f19a807224d97a2157b2685978c97,,,

@@ -1,0 +1,156 @@
+{
+  "base": "G58-RouteBank",
+  "old_hashes": {
+    "val": "c2bae5fadde224ffa98220fba44e07cfd68651f855eec5dd4617efd82c5837c3",
+    "test": "b6dd22c719fbb8265f5477efa7717cf872108ba32de5c760396ee08021ce6d9f"
+  },
+  "test": {
+    "mode": "G29_full",
+    "src": [
+      "9292e96e5a896e5e140e819c6b3a77eccaa8bbe2c2018e3866dbed1307a646a1",
+      "1b850f2ab04ee29696466242294fe845671c8f1b2575413680d18134922d5c48"
+    ],
+    "ema": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d",
+    "train": 2000,
+    "val": 1000
+  },
+  "actions": {
+    "n_detections": 31536,
+    "eligible": 7875,
+    "agree": 6958,
+    "disagree": 917,
+    "high_conf_rejected": 3
+  },
+  "gallery": {
+    "v2_training": "a98031dbe658f88383f2a5b471f41ce14378c1fae97b5d32f947e03023de850d",
+    "counts": [
+      [
+        4822,
+        5625
+      ],
+      [
+        130,
+        83
+      ],
+      [
+        2844,
+        3818
+      ],
+      [
+        571,
+        641
+      ],
+      [
+        746,
+        2602
+      ],
+      [
+        584,
+        397
+      ],
+      [
+        1533,
+        1086
+      ],
+      [
+        78,
+        255
+      ],
+      [
+        1483,
+        3201
+      ],
+      [
+        266,
+        811
+      ],
+      [
+        190,
+        311
+      ],
+      [
+        25,
+        4
+      ]
+    ],
+    "samples": 32106
+  },
+  "validation": {
+    "mode": "G28_TF32",
+    "src": [
+      "8f61db8236a01d153c246c1aedfd4873b5082337a4f8c1e6e86734f9782d334c",
+      "eef89f246c7103325ff6f2c911f47ad84e17aa8db214592aa4c92fd9de70d2e0"
+    ],
+    "ema": "f91f697538b1f025459d57f4359baa20447e3c6ab1cfb7b97f3ab551d733a696",
+    "train": 1333,
+    "val": 667,
+    "v2_training": "f9ada546e5355ef5f3f5c12b7dbf964da2936bc49cf7ee5ed5b87e52810fbb28",
+    "counts": [
+      [
+        3216,
+        3059
+      ],
+      [
+        88,
+        64
+      ],
+      [
+        1894,
+        1812
+      ],
+      [
+        375,
+        376
+      ],
+      [
+        506,
+        1631
+      ],
+      [
+        397,
+        221
+      ],
+      [
+        1146,
+        740
+      ],
+      [
+        55,
+        172
+      ],
+      [
+        1175,
+        2111
+      ],
+      [
+        174,
+        638
+      ],
+      [
+        110,
+        84
+      ],
+      [
+        15,
+        4
+      ]
+    ],
+    "samples": 20063,
+    "n_detections": 26526,
+    "eligible": 8151,
+    "agree": 6808,
+    "disagree": 1343,
+    "high_conf_rejected": 2,
+    "g58": "fe1fc04ab4250932db22415c96d65fc71088c8c8c7841146b2518fab28d9e139"
+  },
+  "code": "0502a34a79ba37dc44b000efc91b8c6f052dbcefdcfb7fa267114817fbf778c1",
+  "frozen": "c5b210d83b0c7520318bfc77e79149a319e275790a2b1ed6c18b49dcf591557e",
+  "archives": "8b641642a44902d10377f9911117fe6a32f3e8884282941c29b021a1bc158f1e",
+  "route": "fe49511ddee5957c6069881e700ade4d8f16d1f971773f5ee9251de968c5537c",
+  "paths": {
+    "/root/v2_g62_1220_a/validation/G62-Foreground/results.zip": "0b1252e0aadee872144902241999fdd90f97d5e5886d9ee5cb1a9b7378209d48",
+    "/root/autodl-tmp/ML_test/submissions/v2_g62_1220/G62-Foreground/results.zip": "73a7b9b878500c2aff72488f68c421b7fc3f19a807224d97a2157b2685978c97"
+  },
+  "uploaded": false,
+  "test_labels": false
+}

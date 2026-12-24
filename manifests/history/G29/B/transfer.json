@@ -1,0 +1,66 @@
+{
+  "sha256": "c0d0f45fa62b785126db5b40f5530866fecaab2d340cea812d2ba5f0f5646163",
+  "loaded_tensors": 796,
+  "shared_aliases": {
+    "decoder.up": "decoder.decoder.up",
+    "decoder.reg_scale": "decoder.decoder.reg_scale"
+  },
+  "new_class_tensors": [
+    "decoder.dec_score_head.0.bias",
+    "decoder.dec_score_head.0.weight",
+    "decoder.dec_score_head.1.bias",
+    "decoder.dec_score_head.1.weight",
+    "decoder.dec_score_head.2.bias",
+    "decoder.dec_score_head.2.weight",
+    "decoder.dec_score_head.3.bias",
+    "decoder.dec_score_head.3.weight",
+    "decoder.denoising_class_embed.weight",
+    "decoder.enc_score_head.bias",
+    "decoder.enc_score_head.weight"
+  ],
+  "rebuilt_buffers": [
+    "decoder.anchors",
+    "decoder.valid_mask"
+  ],
+  "eval_anchors": 27216,
+  "config": "configs/deimv2/deimv2_dinov3_l_coco.yml",
+  "hw": [
+    864,
+    1536
+  ],
+  "num_classes": 12,
+  "backbone": "dinov3_vits16",
+  "matcher": {
+    "weight_dict": {
+      "cost_class": 2,
+      "cost_bbox": 5,
+      "cost_giou": 2
+    },
+    "alpha": 0.25,
+    "gamma": 2.0,
+    "change_matcher": true,
+    "iou_order_alpha": 4.0,
+    "matcher_change_epoch": 50
+  },
+  "loss": {
+    "weight_dict": {
+      "loss_mal": 1,
+      "loss_bbox": 5,
+      "loss_giou": 2,
+      "loss_fgl": 0.15,
+      "loss_ddf": 1.5
+    },
+    "losses": [
+      "mal",
+      "boxes",
+      "local"
+    ],
+    "gamma": 1.5,
+    "alpha": 0.75,
+    "reg_max": 32
+  },
+  "fusion": "zero residuals gated at strides 8/16/32",
+  "trainable_params": 32619012,
+  "dinov3_params": 21601152,
+  "initial_parameters": "dd94887db410d8672356c668f2c0c16b3d8ae7c104029b9e84ba8f9a8eb2a4cf"
+}

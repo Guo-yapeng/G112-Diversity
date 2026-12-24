@@ -1,0 +1,19 @@
+# Install the matching CUDA build of torch and torchvision first. See docs/02_环境配置.md.
+-r requirements.txt
+torch==2.7.1
+torchvision==0.22.1
+opencv-python==4.10.0.84
+PyYAML==6.0.2
+safetensors==0.8.0
+pycocotools==2.0.10
+faster-coco-eval==1.6.7
+Pillow==12.3.0
+numba==0.61.2
+matplotlib==3.10.9
+transformers==4.55.4
+
+# Companion packages recorded in the original environment
+tensorboard==2.19.0
+tqdm==4.70.1
+llvmlite==0.44.0
+accelerate==1.10.1

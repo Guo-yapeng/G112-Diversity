@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "tag": "TestFull",
+    "plan": "071a226863c29c0e7452939ec4ca2f6a0f412265a81e8fa8b8df5e00fa00e0fa",
+    "proposals": "a5bb552c1b70c39e1c2c17f0352dc6f9a3a0c315450b82174e79e80ca15c26b6",
+    "ema": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d",
+    "teacher_bits": "e43349fb59482673cfc862717f983fd162de66610a14027dee8f19357165ce0d",
+    "pairs": "ac139098a7736b1c589f6488c68e58af72b52a55f75f2c11a3cf34afb7e21d70",
+    "links": 1905,
+    "train": 2000,
+    "query": 1000,
+    "query_labels": false
+  },
+  "images": "6dfc4a0b31a5e9dc144fd9216b1c16dd253cc4fab1c76f2e944f047b57139d64",
+  "rows": 12192,
+  "sha": "8233a4979db93ee0cb50bf9f133bb34a453f21de6b1ef2358556289cfc529f5a",
+  "seconds": 20.5
+}

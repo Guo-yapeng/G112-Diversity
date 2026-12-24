@@ -1,0 +1,56 @@
+{
+  "base": "G62-Foreground",
+  "old_hashes": {
+    "val": "0b1252e0aadee872144902241999fdd90f97d5e5886d9ee5cb1a9b7378209d48",
+    "test": "73a7b9b878500c2aff72488f68c421b7fc3f19a807224d97a2157b2685978c97"
+  },
+  "inputs": {
+    "val": {
+      "record": {
+        "inputs": {
+          "ema": "f91f697538b1f025459d57f4359baa20447e3c6ab1cfb7b97f3ab551d733a696",
+          "base": "13941ef143ffd95b8f190af6fa4ff869a26d7dd509e9311fea87ff6022e612d2",
+          "targets": "29e3e0e4b3425a62246cb1a3ef80a1b6a28b71ea180b4d3772445545a1f28dc5",
+          "roster": "333a063cf1112b2ffbcae9395d5e2aabd311ef7f24ad7310fe43c8a2f2b6ae3d",
+          "code": "f23c989409a4aa91074e41a27d781d88cb3604a4aa2fa2b652ec62c4427ad262"
+        },
+        "sha": "fa2c2488c779459a2c92547cefb50a901d037f4391a4a3fe6ab2ad1d3f5cdf76"
+      },
+      "counts": {
+        "up": 261,
+        "down": 184,
+        "material": 220,
+        "with_templates": 1154
+      }
+    },
+    "test": {
+      "record": {
+        "inputs": {
+          "ema": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d",
+          "base": "73a7b9b878500c2aff72488f68c421b7fc3f19a807224d97a2157b2685978c97",
+          "targets": "e43349fb59482673cfc862717f983fd162de66610a14027dee8f19357165ce0d",
+          "roster": "42c4fef720fcaffb23d1f93c199e999d78b2220d0b9d8856e66d6bc5210bc900",
+          "code": "f23c989409a4aa91074e41a27d781d88cb3604a4aa2fa2b652ec62c4427ad262"
+        },
+        "sha": "eab8aec679f418239dd143916f63959a6e8d5b79142270bc2c1b9ce272bf8ea3"
+      },
+      "counts": {
+        "up": 2626,
+        "down": 1586,
+        "material": 2272,
+        "with_templates": 14490
+      }
+    }
+  },
+  "code": "927abc0d5e86777477d6a97adb1820dd183f97202c9ff215b2f6cdd69cad4f15",
+  "frozen": "f23c989409a4aa91074e41a27d781d88cb3604a4aa2fa2b652ec62c4427ad262",
+  "archives": "105dee78a083e5a0cce9433dd1682b76347be8fd9582de4ffefb56f7291a8f87",
+  "source": "31a7ba23094e35b1bef6accacec7cea8cc674a00adb890fd8590932ce81b8b77",
+  "bridge": "93040eb50b001d32c9deccf3eb4eb85e34e5f709800b7af9252bbc123e5b4115",
+  "paths": {
+    "/root/v2_g68_1220_a/validation/G68-Neighbor/results.zip": "d8119355caa3a843da194c850a641ffecd01bb79ebc623cfdb3db3e0b1e749f0",
+    "/root/autodl-tmp/ML_test/submissions/v2_g68_1220/G68-Neighbor/results.zip": "1561d81aad2a88f3230cb067b983dee92d9b6c9e098a29088509bae7ad69de2b"
+  },
+  "uploaded": false,
+  "test_labels": false
+}

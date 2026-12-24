@@ -1,0 +1,10 @@
+{
+  "code": "61eb480e60eec69ca00e6dc9293f79477a784aef2691873d307ed30bbd453053",
+  "source": "13941ef143ffd95b8f190af6fa4ff869a26d7dd509e9311fea87ff6022e612d2",
+  "files": {
+    "bridge_groups.csv": "4517a7d9e60eb9b1f1dc17a0e0b2eaf62c69c73c58d4042258f05603f7e814f6",
+    "bridge_paired.csv": "565da71f363355c5425181078a34314158567b4810c1ac8f072bc540bdd7ff97",
+    "bridge_classes.csv": "47a439e7c74823eb5d26fc02004b785487570de041bfc5d762a0362b1b355da5"
+  },
+  "kind": "Hard development only; G45/G49 previously trained OOF rerankers, no independent new test"
+}

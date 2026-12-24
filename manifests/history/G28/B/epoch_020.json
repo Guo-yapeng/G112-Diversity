@@ -1,0 +1,37 @@
+{
+  "epoch": 20,
+  "step": 1680,
+  "samples": 1344,
+  "boxes": 9657,
+  "seconds": 138.02,
+  "images_sec": 9.737707975924637,
+  "loss": 20.254840657824563,
+  "grad": 30.21174394516718,
+  "lr": {
+    "dinov3": 1.4375000000000006e-06,
+    "detector": 4.312500000000001e-05,
+    "sensors": 8.625000000000002e-05
+  },
+  "sampling": {
+    "samples": 1344,
+    "unique": 1301,
+    "repeated": 43,
+    "order_sha256": "b7c4050e8bbb10661a049bc2578bb6cfffa76da32acab48c0ab793ca81d50629"
+  },
+  "peak": 17.830861568450928,
+  "dual": {
+    "epoch": 20,
+    "official": 0.39404962446902286,
+    "v2": 0.39550205976115477,
+    "ap75": 0.403295036184303,
+    "v2_ap75": 0.4050767094741073,
+    "seconds": 65.2,
+    "ema_sha256": "f91f697538b1f025459d57f4359baa20447e3c6ab1cfb7b97f3ab551d733a696",
+    "file": "val_020.json.gz",
+    "predictions_sha256": "ec66bb018a21264387b72e187cccc730bd300c7e4f3d9f0c033656650933e5d6",
+    "digest": "9f9e4f5e18ba18b3e8f2b2c5760fd28c63e48d2b62ffdcab401cae2eddfbe574"
+  },
+  "last_sha256": "f120f0cd789d97f19ec0d1474396d7cb7d56df7ddc75ba9116e3bfe7f0579aad",
+  "finished": "2026-12-19T08:45:44+08:00",
+  "wall_seconds": 204.834
+}

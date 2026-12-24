@@ -1,0 +1,11 @@
+﻿split,tag,path,images,rows,sha256,changed_images,geometry_changes,score_changes,official,v2
+val,G45-Rank,/root/v2_g49_1219_a/validation/G45-Rank/results.zip,667,66700,3fd418d24abbf823ac4bb7dee429f5ca0c1d07fa295ebdce0bdf3b1dc905bdd3,0,0,0,44.33238523905004,44.46640886820953
+val,G49-Edge,/root/v2_g49_1219_a/validation/G49-Edge/results.zip,667,66700,ece56c5575f066ae5898416c7bb32e57af4c61efcc177d51cf8495a32737d375,580,4205,0,44.37901430792214,44.51394201390101
+val,G49-RouteRank,/root/v2_g49_1219_a/validation/G49-RouteRank/results.zip,667,66700,63e5685424f9706751b65fa1fcd10109b362fa0d06ff1a6ce20f224e01e525ca,667,0,49101,44.507694962690294,44.642848680989424
+val,G49-Pair,/root/v2_g49_1219_a/validation/G49-Pair/results.zip,667,66700,4bfe24bbba8819f0332efaea4a6758be32f3ac486d128849263c225d8ef4e90a,667,4205,47133,44.5222728902167,44.658775692711785
+val,G49-Route,/root/v2_g49_1219_a/validation/G49-Route/results.zip,667,66700,f687055ddfefdcbb103a25e7a9b8d5eec52702e34a035064c5398174d14a4926,667,4205,49101,44.55123960563199,44.686334429537524
+test,G45-Rank,/root/autodl-tmp/ML_test/submissions/v2_g49_1219/G45-Rank/results.zip,1000,100000,a22e1f985124745732fb35c240d440ec8f92c0c4caacd5d809d9613fd35bbe94,0,0,0,,
+test,G49-Edge,/root/autodl-tmp/ML_test/submissions/v2_g49_1219/G49-Edge/results.zip,1000,100000,28766b5c59bf8a6bb7c4d819477d90ed44974d6d2e8c64e46bdccf74d6530619,857,3440,0,,
+test,G49-RouteRank,/root/autodl-tmp/ML_test/submissions/v2_g49_1219/G49-RouteRank/results.zip,1000,100000,3dc9dec38ba375c55de157b12e0131f1843ec7784f7b4e94c7e2372a3749e998,1000,0,56074,,
+test,G49-Pair,/root/autodl-tmp/ML_test/submissions/v2_g49_1219/G49-Pair/results.zip,1000,100000,5889d623e1c7f322e0d2c7066ac24bb8662c48dc754188cf21ed687d747a2412,1000,3440,55575,,
+test,G49-Route,/root/autodl-tmp/ML_test/submissions/v2_g49_1219/G49-Route/results.zip,1000,100000,1120f8ff06a801d0aea423663cc31af7f781a8baff4369a3910edfff5f767724,1000,3440,56074,,

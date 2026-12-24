@@ -1,0 +1,15 @@
+{
+  "sha": "889012f9bca1d5e709853f43427bccb0dce3e2f0a37186b558aad21d998f8588",
+  "plan": "ab72a0c92a9cc557e2bca717aeb0e694ebeeab2150225d4f0201051f674e5617",
+  "test": true,
+  "images": "24e4ef9e743aa9b3d488a43e3f95ec1ab35eed0c2e0181b8cf387f9361ef544a",
+  "rows": [
+    1000,
+    12,
+    100,
+    7
+  ],
+  "model": "a78704bcc987b23a133d1cb075076d7c2ea67a07676d3cb366528faf83209b61",
+  "seconds": 689.5,
+  "query_labels": false
+}

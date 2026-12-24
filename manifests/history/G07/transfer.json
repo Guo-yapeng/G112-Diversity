@@ -1,0 +1,15 @@
+{
+  "source": {
+    "file": "epoch_070_ema.pt",
+    "sha256": "ad3fe10494bc66c1741edc6a726de8f6f694b533336e3d1c769596c0bfb1d308",
+    "size": 127933322,
+    "run": "/root/autodl-tmp/ML_test/v2_workspace/full_runs/full_v2_f01e20_f02_1217_a/F01",
+    "arm": "F01",
+    "kind": "ema",
+    "epoch": 70,
+    "step": 8750,
+    "signature": "e33dc51d940da9a0ffbfcc96206de34a13e8e43e4bd6a6fa542bb0c4841c16b8"
+  },
+  "parameter_sha256": "3749bc4c0e7a97fde48e59360ae029f8a650080f79cf5208f853f00584e4c42b",
+  "exact": true
+}

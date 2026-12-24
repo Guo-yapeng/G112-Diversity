@@ -1,0 +1,163 @@
+{
+  "phase": "G01_full_from_f01e70",
+  "exp": "G07",
+  "mode": "gated",
+  "degrade": false,
+  "balance": true,
+  "fold": null,
+  "epochs": 8,
+  "batch": 8,
+  "workers": 8,
+  "seed": 42,
+  "accumulate": 2,
+  "samples_per_epoch": 2000,
+  "probe": false,
+  "lr": 2e-05,
+  "min_lr": 1e-06,
+  "weight_decay": 0.0001,
+  "clip": 1.0,
+  "warmup_epochs": 1,
+  "freeze_epochs": 0,
+  "peaks": {
+    "backbone": 1e-06,
+    "encoder": 5e-06,
+    "decoder": 1e-05,
+    "head": 2e-05,
+    "sensor": 2e-05
+  },
+  "ema_decay": 0.9999,
+  "ema_tau": 1000.0,
+  "precision": "BF16-forward-FP32-loss",
+  "optimizer": "AdamW",
+  "input_hw": [
+    864,
+    1536
+  ],
+  "init": "F01-epoch070-EMA",
+  "weight_sha256": "ad3fe10494bc66c1741edc6a726de8f6f694b533336e3d1c769596c0bfb1d308",
+  "pretrained": true,
+  "train_labels": "v2",
+  "val_labels": null,
+  "metric": null,
+  "model": "D-FINE-L",
+  "v2": "8264aea1475bf026093f2d547251ac26bddaa5f7fd0a083ef755a7e52be2ae9f",
+  "source": "40261bdaf8e5d4c706fbb2a852f5dde2c52ce8bca7c9d8d060dc10e2fe1c381d",
+  "code": {
+    "v2_entry.py": "f8f2dc05b7758028aa28aa03c9137eb9740b443d3d09adf84e492eb5ab7772b8",
+    "v2_batches.py": "00a5e7bcc8628445d00e63cf3834d3b41b9655a256c65d54ca920ed141e854df",
+    "v2_metrics.py": "c0771a7b206546a4bddbe56cd183c1163f9b54742a7eec4653e60bc2f596a608",
+    "v2_validate.py": "ed49c3a90e7495956cd57fe64bdd3e345dd31abd3940a8e67cab3cb18a91d25b",
+    "v2_run.py": "5fb0b4e7d90810f48a68d0c4b83dd560744fa753606c5f15fab9181520e04cf4",
+    "v2_preflight.py": "1d1decfc4d35e50e98e22e62a562d6cbe73e9ab3d066470f91ba85693f0ebe8b",
+    "v2_stage.py": "a8bc2f0ae4f7fe7d0389f8c3cc5a0232a7cf8fa18e5c69af90f114d53684b586",
+    "v2_train.py": "7d04a37dce291d287db5386f430c0cd842387217a6ef0775222b5c7750333976",
+    "pt_transfer.py": "3903deefdb51fd5e285ebe986febef7d1090b99df39582157ec0c30acc220ff5",
+    "pt_run.py": "80564946701cf21725853da5e367bdaf1a3e7acc65598277a36ad78731a2e715",
+    "pt_train.py": "c033867860b0d28d02ab4a472c59a96874f938125fa438751655db80eb5d82f5",
+    "pt_validate.py": "9a1a5ee9de47fcbf060cc953a6e5d721ce88ac5b6630b335e13e78c472765ea1",
+    "pt_stage.py": "8d98b9a622732bce64a3737a82d1c6273e5c17af5ed08724ecc9bb7d7e9c39e4",
+    "pt_preflight.py": "834fa4afd37a22a41d3426922bbc2a6f6e449c03b5c5b74fea0a762ee9a6d196",
+    "model_gate": "62087f0f9e737d18e7e541ef310552efb00194266a24cc4a77df16aab062bf28",
+    "dfine": "34d63b69a9c176119f9df1ef3669fdf47381dca294e00ba373876a68a345c76f",
+    "s2_core.py": "84fb593a0596d83a49846f70c074d760b5f187e9e14b1b37c6aa6e1e017f3f49",
+    "s2_views.py": "1f62a12e3356feef5d186e1e91973e3ac3f7ebf222910cff37ae2c568fe46aea",
+    "s2_train.py": "1beecd4919747bed37ef3e2a0bd1ae2d357e83f598bad984d22b53ceffc44fa5",
+    "s2_queue.py": "5fa924817fc88b2ff00202032f214778373dc29e52db89ab71e4be3520ab4fe3",
+    "s2_fast_io.py": "93460547f1a595b1eeede2530d70d3451f55adf9b1faf9f8b048c8ba555172c7",
+    "s2_fast_check.py": "a68e6a1c5598d81df1bb25aed7431b78bf42c4105feae6104b7b0d6fbc5d49bc",
+    "s2_fast_core.py": "bdfeb66593f1f08681d63573fe8be4daa192e938e615cdc4e45adf048aa53d98",
+    "s2_fast_train.py": "53952cc90965fd30ff258aea1c99934ede07a8914dbfade2aa86579dd9ba2590",
+    "s2_fast_queue.py": "7e9b4f94d60d2bacda80f69774ae8c51c2ba47384b8f399e01cd37748b91ff1d",
+    "full_boot.py": "0f566f76971ef22d3d0ee61d9834e74745412df772afe4905d3385d8d3cc4e99",
+    "full_io.py": "a3c208c4f59f828d6abeb07686a8fc3fdda9eadd77fa8dec640b7e17c6c20558",
+    "full_sampler.py": "f66594a305103b173f95aab28316034b30c436600937be1b0db59807ac91c2d4",
+    "full_train.py": "a247f5eebd885a0bca7c72b6125e5b593632aa29f30057d6844b78c47ff00570",
+    "full70_f02.py": "206c7306c79dd90a693d154a61d31a76bef86aaf08fbdb50dc996feee9b8eed9",
+    "g07_train.py": "6a2d0a950550cea8e4ea554da2a4f2b52ccc2a50bd104c655a1cd7ab3c47ba33",
+    "g07_data.py": "7c40d250c00aa45acfc3df5035e44f2deac7fac76b7c43b087f9c74f1450fa3b",
+    "g07_views.py": "77631ac5ced1e83fb9571265688a2b654b6459a16a184b046ca910b4cfa8a01c",
+    "g08_train.py": "a751a69382fb872990e8692c390fa277f37e582d21265f9dfa82f9f6d2ad22e0",
+    "g03_model.py": "19b49b771acb3724d7aa762ef6d011af677b33623433b2f3c4e154b695180bdf",
+    "g03_train.py": "14641a1eea775bd8842790665ab1ad818bcfb2d5006ecd600e277f9a403249a9",
+    "g07_queue.py": "bb08e917d12910a44101ca3e8804d925521970e0b3357dbcd72bace333af7e31"
+  },
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "numpy": "1.26.4",
+  "opencv": "4.10.0",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.10.10",
+  "val_interval": null,
+  "validation_batch": null,
+  "reference_hw": [
+    576,
+    1024
+  ],
+  "schedule": "cosine",
+  "recheck": null,
+  "val_workers": 6,
+  "prefetch_factor": 2,
+  "input_storage": "full-v2-fresh-memory",
+  "split": "full",
+  "selection": "fixed epochs, no held-out images",
+  "order_offset": 72,
+  "full_manifest": "aed4bc84463cfcbd6c8a2a9d5f8d4c228a7a71b00137d709d1bce7381559a5d2",
+  "ram_sha256": "f34dcab25bc2291f4a66715f73a4be7f99f27ffc266ee6afe33384b37c050bd0",
+  "frames": 2000,
+  "source_checkpoint": {
+    "file": "epoch_070_ema.pt",
+    "sha256": "ad3fe10494bc66c1741edc6a726de8f6f694b533336e3d1c769596c0bfb1d308",
+    "size": 127933322,
+    "run": "/root/autodl-tmp/ML_test/v2_workspace/full_runs/full_v2_f01e20_f02_1217_a/F01",
+    "arm": "F01",
+    "kind": "ema",
+    "epoch": 70,
+    "step": 8750,
+    "signature": "e33dc51d940da9a0ffbfcc96206de34a13e8e43e4bd6a6fa542bb0c4841c16b8"
+  },
+  "sampling_cap": 107,
+  "tile_policy": {
+    "frame_wh": [
+      1920,
+      1080
+    ],
+    "crop_wh": [
+      1152,
+      648
+    ],
+    "output_wh": [
+      1536,
+      864
+    ],
+    "offsets_xy": [
+      [
+        0,
+        0
+      ],
+      [
+        768,
+        0
+      ],
+      [
+        0,
+        432
+      ],
+      [
+        768,
+        432
+      ]
+    ],
+    "tiles": 1000,
+    "background_tiles": 48,
+    "max_background_per_batch": 1,
+    "max_tiles_per_image": 1,
+    "batch": 8,
+    "min_retained_area": 0.8,
+    "reject_cut_window": true,
+    "seed": 42,
+    "stream": 201,
+    "selection": "shuffle T08 keys, background then foreground, uniform legal corner",
+    "photometry": "T08 stream 0, including its original crop draws",
+    "native": "v2 train PNG only, RGB linear, IR/depth/masks nearest-exact"
+  }
+}

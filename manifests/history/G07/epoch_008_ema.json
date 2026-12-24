@@ -1,0 +1,11 @@
+{
+  "file": "epoch_008_ema.pt",
+  "sha256": "ef49f0532d8b11c11a36c118dd1f81090aec93fd0b8304f1048faf02bc2364c9",
+  "size": 127915146,
+  "run": "/root/autodl-tmp/ML_test/v2_workspace/full_runs/g06_g09_v2_1218_a/G07",
+  "arm": "G07",
+  "kind": "ema",
+  "epoch": 8,
+  "step": 1000,
+  "signature": "0db46c210ec9119a6e4bc75d56c2acd671ce6c35db4101777710e2ec6612bb3d"
+}

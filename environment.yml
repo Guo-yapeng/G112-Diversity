@@ -1,0 +1,9 @@
+name: g112-replay
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.10
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - scipy==1.15.3

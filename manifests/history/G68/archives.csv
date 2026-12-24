@@ -1,0 +1,3 @@
+﻿split,tag,arm,path,images,rows,changed_images,changed_scores,by_class,sha256,v2,raw,ap75
+val,G68-Neighbor,neighbor,/root/v2_g68_1220_a/validation/G68-Neighbor/results.zip,667,66700,71,445,118|3|99|18|35|49|50|0|58|15|0|0,d8119355caa3a843da194c850a641ffecd01bb79ebc623cfdb3db3e0b1e749f0,45.062362187281934,44.92896567375035,47.77233994553267
+test,G68-Neighbor,neighbor,/root/autodl-tmp/ML_test/submissions/v2_g68_1220/G68-Neighbor/results.zip,1000,100000,714,4212,815|17|934|122|287|144|842|0|882|68|101|0,1561d81aad2a88f3230cb067b983dee92d9b6c9e098a29088509bae7ad69de2b,,,

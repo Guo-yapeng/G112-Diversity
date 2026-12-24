@@ -1,0 +1,153 @@
+{
+  "arms": {
+    "Hard": {
+      "path": "/root/v2_g95_1220_a/validation/G95-Rescue/results.zip",
+      "sha256": "7943c94e9d074c6ec360052230f2966dc6ebad3fc942f67bf08c50a2dff80772",
+      "parent": "8e6d7f165d4e06854bc61cfcceffc7c73ea6be8ad38472da4c10d73a72e7c8e6",
+      "images": 667,
+      "rows": 66700,
+      "images_changed": 665,
+      "ordered_lines_changed": 44795,
+      "inputs": {
+        "parent": "48e049b5abd2964e66aeefe9e1d77ea6cbb3853fed9be5750b17b0fb8a15e027",
+        "views": "51b9c89dc3b8515c9e97a5bb7012f15fd90cb1d2e9cfe0f6633ba7847764e9f7",
+        "evidence": "86a6115331b6603fb19d5535be39e1b0b0000cc8b35c71f00cfc91cd5295146a",
+        "dual": "c4e33afb341d8cfaa9d6ac8a23c3e49cb4e15d7640f9caee4bd0e6f8ca59d8bc",
+        "meta_oof": true,
+        "query_labels": false,
+        "added_upgraded": {
+          "rescue": [
+            881,
+            1959
+          ],
+          "strict": [
+            290,
+            992
+          ],
+          "permissive": [
+            1562,
+            2522
+          ],
+          "upgrade": [
+            0,
+            1959
+          ],
+          "fresh": [
+            884,
+            0
+          ],
+          "paired": [
+            567,
+            0
+          ],
+          "positive_rec": [
+            878,
+            1959
+          ],
+          "small_rec": [
+            882,
+            1959
+          ],
+          "strong": [
+            882,
+            1959
+          ],
+          "novel_only": [
+            878,
+            1959
+          ]
+        }
+      }
+    },
+    "TestFull": {
+      "path": "/root/autodl-tmp/ML_test/submissions/v2_g95_1220/G95-Rescue/results.zip",
+      "sha256": "a971b4b2bdc1ad470817089b07ef9a4924a970a74636bf393eb7959d8ac316a1",
+      "parent": "b2ff687a156d51214ce71223505962ac2ec383b6b33948b824d919d9af1d691b",
+      "images": 1000,
+      "rows": 100000,
+      "images_changed": 995,
+      "ordered_lines_changed": 58691,
+      "inputs": {
+        "parent": "404a2814a4e6f2de72e2ebc14d31b0c595170ea56e0dca4e02d8e07862992444",
+        "views": "889012f9bca1d5e709853f43427bccb0dce3e2f0a37186b558aad21d998f8588",
+        "evidence": "a55733b73a5c96eadcadb4cff466c20ff1f8d6feecaa8f747482c70e58578faf",
+        "dual": "974b9cc7a3a70d12d5e08346f499124999fba7429e1705a4fed13f7a8fab3cd3",
+        "meta_oof": false,
+        "query_labels": false,
+        "added_upgraded": {
+          "rescue": [
+            857,
+            2623
+          ],
+          "strict": [
+            250,
+            1311
+          ],
+          "permissive": [
+            1895,
+            3499
+          ],
+          "upgrade": [
+            0,
+            2623
+          ],
+          "fresh": [
+            857,
+            0
+          ],
+          "paired": [
+            527,
+            0
+          ],
+          "positive_rec": [
+            857,
+            2623
+          ],
+          "small_rec": [
+            857,
+            2623
+          ],
+          "strong": [
+            857,
+            2623
+          ],
+          "novel_only": [
+            858,
+            2623
+          ]
+        }
+      }
+    }
+  },
+  "validation": {
+    "Distribution": {
+      "map": 0.5715066393604715,
+      "raw_map": 0.5494415474316057,
+      "map_excl_7_11": 0.685807967232563,
+      "ap75": 0.9513718692046638
+    },
+    "Random": {
+      "map": 0.25088087599031894,
+      "raw_map": 0.24860999728567634,
+      "map_excl_7_11": 0.30105705118835147,
+      "ap75": 0.24806792228840635
+    },
+    "Route": {
+      "map": 0.1345773648071571,
+      "raw_map": 0.13916192263406657,
+      "map_excl_7_11": 0.16149283776861267,
+      "ap75": 0.17802100567497092
+    },
+    "Hard": {
+      "map": 0.5055242720536341,
+      "raw_map": 0.5062368941751103,
+      "map_excl_7_11": 0.6066291264643553,
+      "ap75": 0.7510545949070817
+    }
+  },
+  "plan": "eb1dabc197fac28647efb5aed9ae25441ce54fa6d19d4d2b207d624a8f9564c5",
+  "policy": "rescue",
+  "code": "36ec54da79e1469fd93839116a6d6ebffb496e31782dcd58cd3b278c3ead8c76",
+  "calibration": "381729272f04ceb475c58cbfa90bc06c7fd0539195aac4d0857c1b18b5bcdea8",
+  "test_labels": false
+}

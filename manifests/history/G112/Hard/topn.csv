@@ -1,0 +1,25 @@
+﻿arm,cls,label,gt,top50,top75,far_fp,total50,total75
+base,0,person,1837,1498,1098,128,1716,1205
+base,1,boat,46,35,30,7,42,35
+base,2,animal,1001,830,619,72,943,690
+base,3,seat,211,164,140,11,186,165
+base,4,sign,271,121,95,120,187,113
+base,5,bicycle,224,149,109,31,171,117
+base,6,car,422,315,217,58,394,254
+base,7,ball,28,15,9,8,21,12
+base,8,light,358,168,99,145,262,140
+base,9,garbage can,95,57,42,23,72,52
+base,10,uav,85,71,47,1,78,49
+base,11,tricycle,10,6,6,1,7,7
+priors,0,person,1837,1500,1097,129,1718,1208
+priors,1,boat,46,35,30,7,42,35
+priors,2,animal,1001,834,619,73,948,707
+priors,3,seat,211,165,140,11,187,165
+priors,4,sign,271,121,95,120,186,114
+priors,5,bicycle,224,148,108,31,171,117
+priors,6,car,422,315,217,58,396,259
+priors,7,ball,28,15,9,8,21,12
+priors,8,light,358,169,99,145,263,142
+priors,9,garbage can,95,57,42,24,72,52
+priors,10,uav,85,71,47,1,78,48
+priors,11,tricycle,10,6,6,1,7,7

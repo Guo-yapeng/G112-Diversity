@@ -1,0 +1,4 @@
+﻿archive,online,source,local_test_labels,archive_sha256,path
+G68-Neighbor,0.595,user_report_by_variant,False,1561d81aad2a88f3230cb067b983dee92d9b6c9e098a29088509bae7ad69de2b,/root/autodl-tmp/ML_test/submissions/v2_g68_1220/G68-Neighbor/results.zip
+G77-Blend,0.553,user_report_by_variant,False,2fb5c839549a205dab4ef2e3f657fd0bb039b36f4014c96c0cc4bd5812237242,/root/autodl-tmp/ML_test/submissions/v2_g77_1220/G77-Blend/results.zip
+G77-Views,0.550,user_report_by_variant,False,29e8d52e5f241cd1173e448c549d3007127c35617e7dcb87ae6afe975291f737,/root/autodl-tmp/ML_test/submissions/v2_g77_1220/G77-Views/results.zip

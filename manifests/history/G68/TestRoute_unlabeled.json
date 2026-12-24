@@ -1,0 +1,20 @@
+{
+  "cache": {
+    "inputs": {
+      "ema": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d",
+      "base": "73a7b9b878500c2aff72488f68c421b7fc3f19a807224d97a2157b2685978c97",
+      "targets": "e43349fb59482673cfc862717f983fd162de66610a14027dee8f19357165ce0d",
+      "roster": "42c4fef720fcaffb23d1f93c199e999d78b2220d0b9d8856e66d6bc5210bc900",
+      "code": "f23c989409a4aa91074e41a27d781d88cb3604a4aa2fa2b652ec62c4427ad262"
+    },
+    "sha": "eab8aec679f418239dd143916f63959a6e8d5b79142270bc2c1b9ce272bf8ea3"
+  },
+  "summary": {
+    "up": 2626,
+    "down": 1586,
+    "material": 2272,
+    "with_templates": 14490
+  },
+  "coverage": "75ef56992061ce08980b0f0b5415a9c7f5480c2db3ef9676fb2f1d47d62261a5",
+  "test_labels": false
+}

@@ -1,0 +1,8 @@
+{
+  "run": "/root/autodl-tmp/ML_test/v2_workspace/dual_runs/g01_v2_f0_1218_a/G01",
+  "tag": "epoch_008_ema",
+  "signature": "2efb3b79f6f3b2392b9dbcb39032495baeff4368f92760014680952fac86bc44",
+  "epoch": 8,
+  "step": 672,
+  "sha256": "654172ff48eff63661e849af391344783fb3b5a76b84e493f36c409de451a339"
+}

@@ -1,0 +1,187 @@
+{
+  "name": "Hard",
+  "split": "Hard",
+  "key": "priors",
+  "roster": "e0362082102d936143958243ce8ec96000c9b596f482b56453b6511a64240bb9",
+  "source": {
+    "parent": "134285421d489ed0220a81e8377b277a03daccdc1c15466ccfb0b9615b2ed9ac",
+    "mode": {
+      "parent": "134285421d489ed0220a81e8377b277a03daccdc1c15466ccfb0b9615b2ed9ac",
+      "views": "51b9c89dc3b8515c9e97a5bb7012f15fd90cb1d2e9cfe0f6633ba7847764e9f7",
+      "counts": {
+        "modes": 666,
+        "strict": 358,
+        "wide": 1084,
+        "low": 666,
+        "high": 666,
+        "small": 477,
+        "large": 295,
+        "repeat": 541,
+        "local": 561,
+        "single": 666,
+        "replace": 1389,
+        "score": 1389,
+        "two": 484,
+        "distant": 292
+      },
+      "query_labels": false,
+      "plan": "bc750ae08a1ce2accbfbaa976c1efc6aa685f5602120e055bea772dde8076c44"
+    },
+    "counts": {
+      "balance": 14191,
+      "priors": 14703,
+      "windows": 14704,
+      "strong_mode": 14716,
+      "repeat": 14618
+    },
+    "query_labels": false,
+    "plan": "ba3fc28dd7f6c4cd192a35c6ce9548c1173cfa186491fd67e3879dd955dcf41c"
+  },
+  "plan": "ba3fc28dd7f6c4cd192a35c6ce9548c1173cfa186491fd67e3879dd955dcf41c",
+  "arms": "479c434bcab1ed87d7bfff3428565c4175463c9131a1c5602d404eecbac5f638",
+  "scorer": "8a8a5ae1b7a4fff5bfb0d2bd199629345b394bec0c6263f7b84d545264055b61",
+  "base": {
+    "arm": "base",
+    "n": 667,
+    "boxes": 4588,
+    "classes": 12,
+    "map": 41.795615273826925,
+    "ap50": 65.38415502363505,
+    "ap75": 43.862188703835145,
+    "raw_map": 41.637849761475906,
+    "raw75": 43.68048783271857,
+    "map_excl_7_11": 44.19308876015724,
+    "images_changed": 0
+  },
+  "primary_score": {
+    "arm": "priors",
+    "n": 667,
+    "boxes": 4588,
+    "classes": 12,
+    "map": 41.94212241356346,
+    "ap50": 65.44119751018656,
+    "ap75": 44.029016786849866,
+    "raw_map": 41.79202421044296,
+    "raw75": 43.843213944305774,
+    "map_excl_7_11": 44.36889732784109,
+    "images_changed": 665
+  },
+  "primary": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Hard",
+    "metric": "map",
+    "delta": 0.1465071397365449,
+    "lo": 0.0993230718513101,
+    "hi": 0.18868432460852197,
+    "positive": 1.0,
+    "valid": 394
+  },
+  "ap75": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Hard",
+    "metric": "ap75",
+    "delta": 0.1668280830147245,
+    "lo": 0.10006947930556337,
+    "hi": 0.21901035937487145,
+    "positive": 1.0,
+    "valid": 394
+  },
+  "raw": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "official",
+    "split": "Hard",
+    "metric": "map",
+    "delta": 0.15417444896703353,
+    "lo": 0.10260636491360434,
+    "hi": 0.1940920911070807,
+    "positive": 1.0,
+    "valid": 394
+  },
+  "common": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Hard",
+    "metric": "map_no_ball_tricycle",
+    "delta": 0.17580856768385394,
+    "lo": 0.11918768622157212,
+    "hi": 0.22642118953022639,
+    "positive": 1.0,
+    "valid": 394
+  },
+  "against": {
+    "windows": {
+      "arm": "priors",
+      "ref": "windows",
+      "labels": "v2",
+      "split": "Hard",
+      "metric": "map",
+      "delta": -0.0077428519927096795,
+      "lo": -0.012386603733242959,
+      "hi": 0.011081286648242138,
+      "positive": 0.37817258883248733,
+      "valid": 394
+    },
+    "balance": {
+      "arm": "priors",
+      "ref": "balance",
+      "labels": "v2",
+      "split": "Hard",
+      "metric": "map",
+      "delta": 0.10597080151169373,
+      "lo": 0.07171878669180204,
+      "hi": 0.1497145440983925,
+      "positive": 1.0,
+      "valid": 394
+    },
+    "paired": {
+      "arm": "priors",
+      "ref": "paired",
+      "labels": "v2",
+      "split": "Hard",
+      "metric": "map",
+      "delta": 0.042541818905468126,
+      "lo": 0.019309013353973434,
+      "hi": 0.06016401543114194,
+      "positive": 1.0,
+      "valid": 394
+    },
+    "integrated": {
+      "arm": "priors",
+      "ref": "integrated",
+      "labels": "v2",
+      "split": "Hard",
+      "metric": "map",
+      "delta": 0.016780412198714997,
+      "lo": -0.003303390198909622,
+      "hi": 0.04060120179462994,
+      "positive": 0.9467005076142132,
+      "valid": 394
+    },
+    "modes": {
+      "arm": "priors",
+      "ref": "modes",
+      "labels": "v2",
+      "split": "Hard",
+      "metric": "map",
+      "delta": 0.030029298776505422,
+      "lo": 0.007985774758155576,
+      "hi": 0.05748286629849298,
+      "positive": 0.9974619289340102,
+      "valid": 394
+    }
+  },
+  "files": {
+    "scores.csv": "d1d2ba793fb63c569f8e57de762706ba3cb836c9f5a4ed1c810c11bacc861285",
+    "paired.csv": "3ad23f6144180af3032dd15c764af5f23fcf13935d19d670c6289f33be708722",
+    "categories.csv": "424869a1f7e511b009c63a1eb9c07aadf7a22105b1b40ef9612ad14b224acc4d",
+    "groups.csv": "0abcba3b0be1bf7b8481c1537dc8e4eecb10642d7403aa05dfe11656798e9e2c",
+    "topn.csv": "531e5eaa05f3c3fe0b280500d2bf97c1516dda2740ba752f870f0da4ebcea1e9",
+    "hits.csv": "1d369bd05a357bf5ce40973f9783afbcd7c993cd72ea9938648affe1168786fe"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "arms": {
+    "val": {
+      "path": "/root/v2_g81_1220_a/validation/G81-Peak/results.zip",
+      "sha256": "8e6d7f165d4e06854bc61cfcceffc7c73ea6be8ad38472da4c10d73a72e7c8e6",
+      "parent": "d8119355caa3a843da194c850a641ffecd01bb79ebc623cfdb3db3e0b1e749f0",
+      "tracks": "894355bbf24ff95376cba26b597d9cb38a7c8833d28255e0157f333b35d0daf1",
+      "images": 667,
+      "lines": 66700,
+      "changed_images": 64,
+      "changed_boxes": 206,
+      "classes": [
+        59,
+        2,
+        42,
+        13,
+        9,
+        31,
+        19,
+        0,
+        26,
+        5,
+        0,
+        0
+      ]
+    },
+    "test": {
+      "path": "/root/autodl-tmp/ML_test/submissions/v2_g81_1220/G81-Peak/results.zip",
+      "sha256": "b2ff687a156d51214ce71223505962ac2ec383b6b33948b824d919d9af1d691b",
+      "parent": "1561d81aad2a88f3230cb067b983dee92d9b6c9e098a29088509bae7ad69de2b",
+      "tracks": "8233a4979db93ee0cb50bf9f133bb34a453f21de6b1ef2358556289cfc529f5a",
+      "images": 1000,
+      "lines": 100000,
+      "changed_images": 674,
+      "changed_boxes": 2841,
+      "classes": [
+        450,
+        14,
+        547,
+        151,
+        154,
+        76,
+        641,
+        0,
+        724,
+        45,
+        39,
+        0
+      ]
+    }
+  },
+  "code": "dbc7c80f7cc4c43e980e1b81d005d2a1ee006d1bd9f91a75e2fd9ce63d290311",
+  "plan": "af3b6839b6a79c3b75438e01e216aa46bcd8bc36035b8c90c056d607cf23c034",
+  "metrics": {
+    "Route": {
+      "map": -0.009211791325114405,
+      "raw_map": -0.009616678610107954,
+      "map_excl_7_11": -0.011054149590172813
+    },
+    "Hard": {
+      "map": 0.007983772648586296,
+      "raw_map": 0.009930128893927304,
+      "map_excl_7_11": 0.009580527178300713
+    },
+    "Distribution": {
+      "map": 0.1905234886380427,
+      "raw_map": 0.1980720553911297,
+      "map_excl_7_11": 0.22862818636566828
+    },
+    "Random": {
+      "map": 0.09873245409571041,
+      "raw_map": 0.11073563797441466,
+      "map_excl_7_11": 0.11847894491485533
+    }
+  },
+  "policy": "loc_only",
+  "test_labels": false
+}

@@ -1,0 +1,187 @@
+{
+  "name": "Distribution",
+  "split": "Distribution",
+  "key": "priors",
+  "roster": "47189eb318edca2ca79cda79cbdd1e2110401301244fdad11092fe7e042ab8f0",
+  "source": {
+    "parent": "a8feb6feea90264a306af353c7c485fa02f5525fdcb06cc944c3a5e97d2094a8",
+    "mode": {
+      "parent": "a8feb6feea90264a306af353c7c485fa02f5525fdcb06cc944c3a5e97d2094a8",
+      "views": "34f560c523bc658be39e1bea796d4221fe46c636414f290c716545932c3c758b",
+      "counts": {
+        "modes": 726,
+        "strict": 385,
+        "wide": 1284,
+        "low": 726,
+        "high": 726,
+        "small": 496,
+        "large": 331,
+        "repeat": 618,
+        "local": 607,
+        "single": 726,
+        "replace": 1132,
+        "score": 1132,
+        "two": 532,
+        "distant": 332
+      },
+      "query_labels": false,
+      "plan": "bc750ae08a1ce2accbfbaa976c1efc6aa685f5602120e055bea772dde8076c44"
+    },
+    "counts": {
+      "balance": 13391,
+      "priors": 13949,
+      "windows": 13946,
+      "strong_mode": 13962,
+      "repeat": 13862
+    },
+    "query_labels": false,
+    "plan": "ba3fc28dd7f6c4cd192a35c6ce9548c1173cfa186491fd67e3879dd955dcf41c"
+  },
+  "plan": "ba3fc28dd7f6c4cd192a35c6ce9548c1173cfa186491fd67e3879dd955dcf41c",
+  "arms": "cae3243f0619e2745f695356a7acccb218095ff6a52ffba8423956c4a71f71db",
+  "scorer": "8a8a5ae1b7a4fff5bfb0d2bd199629345b394bec0c6263f7b84d545264055b61",
+  "base": {
+    "arm": "base",
+    "n": 667,
+    "boxes": 4534,
+    "classes": 12,
+    "map": 55.17705982489402,
+    "ap50": 81.7033467070401,
+    "ap75": 57.52804202073435,
+    "raw_map": 54.08150866924537,
+    "raw75": 56.033483386360615,
+    "map_excl_7_11": 57.0185391449725,
+    "images_changed": 0
+  },
+  "primary_score": {
+    "arm": "priors",
+    "n": 667,
+    "boxes": 4534,
+    "classes": 12,
+    "map": 55.436860292804866,
+    "ap50": 81.86592529356453,
+    "ap75": 58.05564760476641,
+    "raw_map": 54.34038026930818,
+    "raw75": 56.58617351187895,
+    "map_excl_7_11": 57.33029970646551,
+    "images_changed": 662
+  },
+  "primary": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Distribution",
+    "metric": "map",
+    "delta": 0.25980046791083733,
+    "lo": 0.14739991701858446,
+    "hi": 0.4633410221116289,
+    "positive": 1.0,
+    "valid": 336
+  },
+  "ap75": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Distribution",
+    "metric": "ap75",
+    "delta": 0.5276055840320583,
+    "lo": 0.24967744952979923,
+    "hi": 1.1068931716450203,
+    "positive": 1.0,
+    "valid": 336
+  },
+  "raw": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "official",
+    "split": "Distribution",
+    "metric": "map",
+    "delta": 0.25887160006281096,
+    "lo": 0.15034894240790495,
+    "hi": 0.4634382722602052,
+    "positive": 1.0,
+    "valid": 336
+  },
+  "common": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Distribution",
+    "metric": "map_no_ball_tricycle",
+    "delta": 0.3117605614930048,
+    "lo": 0.17687990042230134,
+    "hi": 0.5560092265339547,
+    "positive": 1.0,
+    "valid": 336
+  },
+  "against": {
+    "windows": {
+      "arm": "priors",
+      "ref": "windows",
+      "labels": "v2",
+      "split": "Distribution",
+      "metric": "map",
+      "delta": 0.011913765140083058,
+      "lo": -0.006571844180798049,
+      "hi": 0.02334060944552854,
+      "positive": 0.8541666666666666,
+      "valid": 336
+    },
+    "balance": {
+      "arm": "priors",
+      "ref": "balance",
+      "labels": "v2",
+      "split": "Distribution",
+      "metric": "map",
+      "delta": 0.21570895169242613,
+      "lo": 0.11954484641797564,
+      "hi": 0.4125422358491699,
+      "positive": 1.0,
+      "valid": 336
+    },
+    "paired": {
+      "arm": "priors",
+      "ref": "paired",
+      "labels": "v2",
+      "split": "Distribution",
+      "metric": "map",
+      "delta": 0.03313910689888081,
+      "lo": 0.01047766535898307,
+      "hi": 0.0670223973417017,
+      "positive": 0.9940476190476191,
+      "valid": 336
+    },
+    "integrated": {
+      "arm": "priors",
+      "ref": "integrated",
+      "labels": "v2",
+      "split": "Distribution",
+      "metric": "map",
+      "delta": 0.01904111509666214,
+      "lo": -0.005956637324173766,
+      "hi": 0.03462536754555138,
+      "positive": 0.9345238095238095,
+      "valid": 336
+    },
+    "modes": {
+      "arm": "priors",
+      "ref": "modes",
+      "labels": "v2",
+      "split": "Distribution",
+      "metric": "map",
+      "delta": 0.04473149598742245,
+      "lo": 0.01269538684296638,
+      "hi": 0.08034302762900809,
+      "positive": 0.9940476190476191,
+      "valid": 336
+    }
+  },
+  "files": {
+    "scores.csv": "7f48cf76efed7653f5698d7ae2ff438bad206f6d5fffe6fc8861fc4af35fb3d4",
+    "paired.csv": "caf95a780cb7da6ed0f3e6a21c908a9905305eca7d34005457cfd30063e930a6",
+    "categories.csv": "692fb666c77fe07737c3744a1dcecef0d1ac271c4914d5af1b11062a738aed95",
+    "groups.csv": "ce317e0e133394a94e0d4398b88765da32b5dd520b9770aebbe5e5e1c2d43dc3",
+    "topn.csv": "9ff04bacb03e1d39eb4217903d43f1db26c9d8eaf9c80c8b5de268fda67e2587",
+    "hits.csv": "093cd20879b03ced9403f0ec92bd0e5ac9a76e2fd63c0e0128d6962a46a56516"
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "source": {
+    "/root/v2_g38_1219_a/gray.npy": "88f81f0dbb309f8abc7c73831a7b02518ca9995900854e8a917faa85900780cc",
+    "/root/v2_g53_1219_a/warps.npz": "3f49c18c2b7e4ee4c82fd6b56b604187ce7ccbe2fde040e7c35845d3ef9f3b6e"
+  },
+  "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+  "blocks": [
+    {
+      "file": "00000.npy",
+      "sha": "39a415801b680844bacd14937deb41112ab49f599249da9a9fd5452115556903",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 291558,
+      "stable": 231650
+    },
+    {
+      "file": "00180.npy",
+      "sha": "b07d7fee83df1b4e6b8ab36d3b46517929a439ea356558003dbefa237d2f52ff",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 360651,
+      "stable": 278194
+    },
+    {
+      "file": "00360.npy",
+      "sha": "a00e148160c7bb3e215c1021ca213694b269cf638cf51f66225b4b9827f71367",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 402044,
+      "stable": 257660
+    },
+    {
+      "file": "00540.npy",
+      "sha": "f3f400e46eb6c1c3cf216494abb1b24fcd0e0b4e9c5cdb3df1acfdf2a73100de",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 313586,
+      "stable": 216930
+    },
+    {
+      "file": "00720.npy",
+      "sha": "faa7c722e7e9dfc8e9ce02e95891547c341d8d539a316c260586ab8dd2647a4b",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 362333,
+      "stable": 261423
+    },
+    {
+      "file": "00900.npy",
+      "sha": "d451efc1f78086c9e09c82aaf6a8fdfe86bba1d7696772f992482052ffd5b2ef",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 321571,
+      "stable": 255914
+    },
+    {
+      "file": "01080.npy",
+      "sha": "2ac5c452a390b2f18e31463da462708ede920eb9d6a9328273cb572aaeb0191c",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 356749,
+      "stable": 267182
+    },
+    {
+      "file": "01260.npy",
+      "sha": "e5818139538253cfcbf13a32c5891d31b689e55ed1ca94865d70c57a363d94d4",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 258112,
+      "stable": 172611
+    },
+    {
+      "file": "01440.npy",
+      "sha": "378b06262b7189651d273051eca470e88d8816bd6dd9709024481fade0d6688c",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 358887,
+      "stable": 277569
+    },
+    {
+      "file": "01620.npy",
+      "sha": "a9c2d1ce2de966bbdc7499fa2d640f4893ec8ad840a44c60a622cb3ece3673f8",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 354342,
+      "stable": 254657
+    },
+    {
+      "file": "01800.npy",
+      "sha": "2ba45f201ba67e7877a6514a300d07bbd1743ad95f5ceab865bd74a7f272fff5",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 384974,
+      "stable": 287894
+    },
+    {
+      "file": "01980.npy",
+      "sha": "d78f22d13cbb533eef4d01a16976acac4a87f4859f5256a1c176c948234b6741",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 372030,
+      "stable": 296674
+    },
+    {
+      "file": "02160.npy",
+      "sha": "806d5d66ec33a3027f4302fd8298df4ef68c84c1cc5a41f69cd424577d890a30",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 362533,
+      "stable": 285948
+    },
+    {
+      "file": "02340.npy",
+      "sha": "0bb5e16417291b7132a6135e9a145c21723e19f2d635e18edc3d402d05637af5",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 394183,
+      "stable": 297526
+    },
+    {
+      "file": "02520.npy",
+      "sha": "55fef98394bec31f0860d17be88621b876d6efde72ae42017b2c38142fa99b0f",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 423509,
+      "stable": 322790
+    },
+    {
+      "file": "02700.npy",
+      "sha": "86a485e4d1b76d5c27215f5407b09da686d46df24fc08a45be07a67b563de198",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 399170,
+      "stable": 327046
+    },
+    {
+      "file": "02880.npy",
+      "sha": "0b7ba724a365866b92682152d6928a9a646ee3c27b854a7c945ce81e9f0a20d2",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 334440,
+      "stable": 267518
+    },
+    {
+      "file": "03060.npy",
+      "sha": "792a1c1d24af70bdc3a52296ee5d92e98b726e91dc68f988d5bba454e3402820",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 344851,
+      "stable": 216705
+    },
+    {
+      "file": "03240.npy",
+      "sha": "0a25d1430f702e59a72203ebce2a83a2d92c278842db8916b5b14a344ccec14a",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 283958,
+      "stable": 200242
+    },
+    {
+      "file": "03420.npy",
+      "sha": "fc08517255cbf4f9987f4fe539b10da323f4531599d5b634c100419bed73fcb0",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 232027,
+      "stable": 179881
+    },
+    {
+      "file": "03600.npy",
+      "sha": "572b4ab18765abd1f5f9187b8ea6bf1cfb418207e984a4e34263cac09766c00b",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 268375,
+      "stable": 199940
+    },
+    {
+      "file": "03780.npy",
+      "sha": "130104cef63a4922d4670ccffa9a0092175bd0a20e802bc66fc39eaf650822bb",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 394518,
+      "stable": 321295
+    },
+    {
+      "file": "03960.npy",
+      "sha": "05ed36660f144802d366d5cbd4c9975b7783a60753c66f3b92cf674d4cafc782",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 424692,
+      "stable": 324141
+    },
+    {
+      "file": "04140.npy",
+      "sha": "617eee389b150bbf70d922898a18e790a18ea1afce56f003f9010a8e595d780c",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 361730,
+      "stable": 284094
+    },
+    {
+      "file": "04320.npy",
+      "sha": "a0c1f4e227423caad4b2034875bf056c40e732413b9901665bfdfc2fede9001e",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 302382,
+      "stable": 236396
+    },
+    {
+      "file": "04500.npy",
+      "sha": "5e1d4ed3eea6d58a34d42fd287d1941f2388a4c2f5407056c18828970ffee877",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 315806,
+      "stable": 232205
+    },
+    {
+      "file": "04680.npy",
+      "sha": "6cb5d978f3ea9cfcc8def07feda5ca7eab21809a115fe0f23634dfdaa62e3c6f",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 421718,
+      "stable": 316675
+    },
+    {
+      "file": "04860.npy",
+      "sha": "b888e0316d6ba5b95515e5ed9c66401991f3869a72fa91cd515e546cb221e6ff",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 419320,
+      "stable": 262458
+    },
+    {
+      "file": "05040.npy",
+      "sha": "ee43c52f2d04e9d0e8374151f2f76a9972c4fc49626e6550d5a888433001af63",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 321598,
+      "stable": 250758
+    },
+    {
+      "file": "05220.npy",
+      "sha": "19c457627bbfbccf9dffe80ca8a56917cddf300fd55d35a79d609860b29c6946",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 375915,
+      "stable": 285903
+    },
+    {
+      "file": "05400.npy",
+      "sha": "e589d50c03a1bbc0905cc54e3df8ed23572c63760a3c23d86e0f3255404398f0",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 345259,
+      "stable": 274006
+    },
+    {
+      "file": "05580.npy",
+      "sha": "f54c0cd4919d5d838adf362f833abb3dc3572bff19438a5baefc511ab3dea2b3",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 359516,
+      "stable": 279825
+    },
+    {
+      "file": "05760.npy",
+      "sha": "79436379b9233ed9c18346d09b3e6e1457a52ec71cd4de9f4beca5efe3b1daf5",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 452107,
+      "stable": 357534
+    },
+    {
+      "file": "05940.npy",
+      "sha": "e45d11d7b49dfeed94e465d79b25888b304b0ab4cb8bc7cfda9e2355f4451e8a",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 350390,
+      "stable": 272427
+    },
+    {
+      "file": "06120.npy",
+      "sha": "50d8da8f3882bee1ee54c87f1d273f6aa848c47e6f2da6680784154f1b494a8e",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 290967,
+      "stable": 231396
+    },
+    {
+      "file": "06300.npy",
+      "sha": "d9e882693d9c3f0d1a1c5a4c1926956692bb785889e0136a5e167675dd9c94b2",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 180,
+      "valid": 385902,
+      "stable": 306508
+    },
+    {
+      "file": "06480.npy",
+      "sha": "d8dd54e2c9fab962ebf9e7c802d1f04c75f81858093770ce8c3631ee0dda23cf",
+      "code": "cb31e4d6988b6991e2f4922462171ba5f50ffad8ef227cf339eecad75d6a0304",
+      "n": 92,
+      "valid": 178214,
+      "stable": 133863
+    }
+  ],
+  "points": 3600,
+  "pairs": 6572,
+  "valid": 12879917,
+  "stable": 9725438,
+  "sec": 94.8
+}

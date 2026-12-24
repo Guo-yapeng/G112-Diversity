@@ -1,0 +1,187 @@
+{
+  "name": "Random",
+  "split": "Random",
+  "key": "priors",
+  "roster": "054b9e5e7ec0b685d77a537570bde892c66bfaa3c585f61d6b6b12d5b119c82f",
+  "source": {
+    "parent": "734454b7a12d3fc844eb9a2cad095ee5ffbe0df6cd2b6f45fe8bc6247f053dbd",
+    "mode": {
+      "parent": "734454b7a12d3fc844eb9a2cad095ee5ffbe0df6cd2b6f45fe8bc6247f053dbd",
+      "views": "5bb0772b8f33cd955f68746077ef74344d4c56a729eaafcd2b35f49b3995e99d",
+      "counts": {
+        "modes": 745,
+        "strict": 377,
+        "wide": 1326,
+        "low": 745,
+        "high": 745,
+        "small": 505,
+        "large": 344,
+        "repeat": 628,
+        "local": 640,
+        "single": 745,
+        "replace": 1290,
+        "score": 1290,
+        "two": 565,
+        "distant": 323
+      },
+      "query_labels": false,
+      "plan": "bc750ae08a1ce2accbfbaa976c1efc6aa685f5602120e055bea772dde8076c44"
+    },
+    "counts": {
+      "balance": 12359,
+      "priors": 12934,
+      "windows": 12932,
+      "strong_mode": 12959,
+      "repeat": 12840
+    },
+    "query_labels": false,
+    "plan": "ba3fc28dd7f6c4cd192a35c6ce9548c1173cfa186491fd67e3879dd955dcf41c"
+  },
+  "plan": "ba3fc28dd7f6c4cd192a35c6ce9548c1173cfa186491fd67e3879dd955dcf41c",
+  "arms": "a6a1cc6ebd2faf8751644a55dc86743705c3fe51518dd0d8f085157f418e14b6",
+  "scorer": "8a8a5ae1b7a4fff5bfb0d2bd199629345b394bec0c6263f7b84d545264055b61",
+  "base": {
+    "arm": "base",
+    "n": 667,
+    "boxes": 4869,
+    "classes": 12,
+    "map": 49.89862281600373,
+    "ap50": 75.23203144880517,
+    "ap75": 52.93890874832611,
+    "raw_map": 49.10801323911752,
+    "raw75": 51.77413467770647,
+    "map_excl_7_11": 54.880590372722416,
+    "images_changed": 0
+  },
+  "primary_score": {
+    "arm": "priors",
+    "n": 667,
+    "boxes": 4869,
+    "classes": 12,
+    "map": 50.11857393905397,
+    "ap50": 75.42455668314463,
+    "ap75": 53.28954448093109,
+    "raw_map": 49.3316844993589,
+    "raw75": 52.11406937781262,
+    "map_excl_7_11": 55.14453172038274,
+    "images_changed": 665
+  },
+  "primary": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Random",
+    "metric": "map",
+    "delta": 0.21995112305025596,
+    "lo": 0.11750470867625028,
+    "hi": 0.33416052811355956,
+    "positive": 1.0,
+    "valid": 397
+  },
+  "ap75": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Random",
+    "metric": "ap75",
+    "delta": 0.3506357326049881,
+    "lo": 0.17357250444315742,
+    "hi": 0.5542078084853767,
+    "positive": 1.0,
+    "valid": 397
+  },
+  "raw": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "official",
+    "split": "Random",
+    "metric": "map",
+    "delta": 0.223671260241379,
+    "lo": 0.12152856538832096,
+    "hi": 0.34706334217102763,
+    "positive": 1.0,
+    "valid": 397
+  },
+  "common": {
+    "arm": "priors",
+    "ref": "base",
+    "labels": "v2",
+    "split": "Random",
+    "metric": "map_no_ball_tricycle",
+    "delta": 0.2639413476603072,
+    "lo": 0.14100565041150034,
+    "hi": 0.4009926337362715,
+    "positive": 1.0,
+    "valid": 397
+  },
+  "against": {
+    "windows": {
+      "arm": "priors",
+      "ref": "windows",
+      "labels": "v2",
+      "split": "Random",
+      "metric": "map",
+      "delta": 0.01637402600967393,
+      "lo": -0.0060095398063078845,
+      "hi": 0.08427364407272762,
+      "positive": 0.8589420654911839,
+      "valid": 397
+    },
+    "balance": {
+      "arm": "priors",
+      "ref": "balance",
+      "labels": "v2",
+      "split": "Random",
+      "metric": "map",
+      "delta": 0.18190581798607156,
+      "lo": 0.0961814810014585,
+      "hi": 0.29095933965325077,
+      "positive": 1.0,
+      "valid": 397
+    },
+    "paired": {
+      "arm": "priors",
+      "ref": "paired",
+      "labels": "v2",
+      "split": "Random",
+      "metric": "map",
+      "delta": 0.04171932695793696,
+      "lo": -0.003697979882711577,
+      "hi": 0.08215020276292458,
+      "positive": 0.9672544080604534,
+      "valid": 397
+    },
+    "integrated": {
+      "arm": "priors",
+      "ref": "integrated",
+      "labels": "v2",
+      "split": "Random",
+      "metric": "map",
+      "delta": 0.045875379707099234,
+      "lo": 0.007554323886835175,
+      "hi": 0.1250752806947692,
+      "positive": 0.9974811083123426,
+      "valid": 397
+    },
+    "modes": {
+      "arm": "priors",
+      "ref": "modes",
+      "labels": "v2",
+      "split": "Random",
+      "metric": "map",
+      "delta": 0.050824869153502414,
+      "lo": 0.005416685562710796,
+      "hi": 0.1329635154113957,
+      "positive": 0.982367758186398,
+      "valid": 397
+    }
+  },
+  "files": {
+    "scores.csv": "18f21f0e60637079a9963d814e0bbd7a65cfb9715b3d6d195a3c46db8ff8225f",
+    "paired.csv": "2ebd07ce4236f215e8dddf0e3d74f73a1073f37dc3fa58bf7badba201542afcf",
+    "categories.csv": "284eee0b54f0b77d002385b1b5919f73977b6ee1b1c1e7dbd6274927d84be86c",
+    "groups.csv": "ad6d82454f2faf716629748f355b62742e8264fa4b63938aa854e35f6e18dc7a",
+    "topn.csv": "6b9c00d2f603c779c22f230ea09c75f7210da60431aacc68366ce560ceff157b",
+    "hits.csv": "e2c063c4e2381e1d2070fa7e9853010834036358e8ed6ab90e3504444038096e"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "plan": "f0485f573b55ddbf3c14e12ba444bdf9cf47b6477ce40f67aee7838c6aa1b96f",
+    "query_labels": false,
+    "parents": {
+      "TestFull": "404a2814a4e6f2de72e2ebc14d31b0c595170ea56e0dca4e02d8e07862992444"
+    }
+  },
+  "sha": "974b9cc7a3a70d12d5e08346f499124999fba7429e1705a4fed13f7a8fab3cd3",
+  "train": "38b4c51af1f5284ecd10f8199305e61fffd0e6455010da3d050ce27841c7173e",
+  "query": "24e4ef9e743aa9b3d488a43e3f95ec1ab35eed0c2e0181b8cf387f9361ef544a",
+  "teacher": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d",
+  "proposal": "a5bb552c1b70c39e1c2c17f0352dc6f9a3a0c315450b82174e79e80ca15c26b6",
+  "templates": 61306,
+  "query_count": 21244
+}

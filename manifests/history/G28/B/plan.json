@@ -1,0 +1,217 @@
+{
+  "run": "G28-B",
+  "data": "8264aea1475bf026093f2d547251ac26bddaa5f7fd0a083ef755a7e52be2ae9f",
+  "raw": "40261bdaf8e5d4c706fbb2a852f5dde2c52ce8bca7c9d8d060dc10e2fe1c381d",
+  "fold": 0,
+  "n_train": 1333,
+  "n_val": 667,
+  "train_scenes": 566,
+  "val_scenes": 291,
+  "roster": "5b88a02f2eb05103212c446a46ca566131035d959aebc249fcc32f5a6ef2b540",
+  "channels": [
+    "R",
+    "G",
+    "B",
+    "IR",
+    "depth",
+    "ir_valid",
+    "depth_valid"
+  ],
+  "ram": "64ef946df6ccb10060e4a0f1465822be5f191d5c00a9f1e59e4a6858f15a6fa2",
+  "code": {
+    "g28_train.py": "d00513aff094516d36da6fbfc8507b58a6b36e714e980f1d066273268317cafa",
+    "g28_probe.py": "5766c9171f6f13e77e3a24e0b3e0a1884ea3f9f50df6d5cca258b44071fdce01",
+    "g28_model.py": "a1229d89cdeae7da4bf59a688c5605f79695b807174a9872fe8e64463aa5baa6",
+    "s2_views.py": "1f62a12e3356feef5d186e1e91973e3ac3f7ebf222910cff37ae2c568fe46aea",
+    "s2_fast_io.py": "93460547f1a595b1eeede2530d70d3451f55adf9b1faf9f8b048c8ba555172c7",
+    "v2_entry.py": "f8f2dc05b7758028aa28aa03c9137eb9740b443d3d09adf84e492eb5ab7772b8",
+    "v2_batches.py": "00a5e7bcc8628445d00e63cf3834d3b41b9655a256c65d54ca920ed141e854df",
+    "v2_run.py": "5fb0b4e7d90810f48a68d0c4b83dd560744fa753606c5f15fab9181520e04cf4",
+    "v2_validate.py": "ed49c3a90e7495956cd57fe64bdd3e345dd31abd3940a8e67cab3cb18a91d25b",
+    "dual_validate.py": "999cd71be763dff51ffcd6d2816b764cf1311b49871fca8f74ccdb4b997f3d54",
+    "v2_metrics.py": "c0771a7b206546a4bddbe56cd183c1163f9b54742a7eec4653e60bc2f596a608"
+  },
+  "official_commit": "50b1f3e0db2a748d9bf3bd7a75a471abbbac9083",
+  "archive": "d89c17252fa199d55dfd21e73228627c203fc22a60cb690c9ed146aea762b711",
+  "init": "Intellindust/DEIMv2_DINOv3_L_COCO",
+  "revision": "6ce90ce18c14271c8ce145c35626d9a6544f881b",
+  "coco_sha": "c0d0f45fa62b785126db5b40f5530866fecaab2d340cea812d2ba5f0f5646163",
+  "hw": [
+    864,
+    1536
+  ],
+  "train": "BF16 forward FP32 loss, fixed BN stats",
+  "eval": "FP32 TF32 off, single view top100",
+  "seed": 42,
+  "balanced": true,
+  "degrade": false,
+  "sampling": {
+    "1": {
+      "samples": 1344,
+      "unique": 1292,
+      "repeated": 52,
+      "order_sha256": "f6ad44a96287b36ab12119a6de0be61a3716750c190ae6e3952ca6644197b1f6"
+    },
+    "2": {
+      "samples": 1344,
+      "unique": 1292,
+      "repeated": 52,
+      "order_sha256": "1e17c157ba75f5d775d9b4160ac921eb396ccb62519191806c359406f2aa5cb5"
+    },
+    "3": {
+      "samples": 1344,
+      "unique": 1295,
+      "repeated": 49,
+      "order_sha256": "c25c216d4e3dc038d6e76a8ffeef10a6f94b3c3d394d172de314e69d9d312482"
+    },
+    "4": {
+      "samples": 1344,
+      "unique": 1295,
+      "repeated": 49,
+      "order_sha256": "539daab8b0f3895f4e7f8d150d10528624e11a118800c32ba40fd46d90486f78"
+    },
+    "5": {
+      "samples": 1344,
+      "unique": 1294,
+      "repeated": 50,
+      "order_sha256": "f818cbb03fbddd30ee0156676118914221fec1558dc67de1ab8246aa8ac3bc40"
+    },
+    "6": {
+      "samples": 1344,
+      "unique": 1296,
+      "repeated": 48,
+      "order_sha256": "c9c30b3bf5b5d27b3b4820306193df019791e73da3151678c2105fec85899e1e"
+    },
+    "7": {
+      "samples": 1344,
+      "unique": 1297,
+      "repeated": 47,
+      "order_sha256": "13be031137879b3bf4493043b1cc837c75d86517088aac33d4eca5e4717c46d5"
+    },
+    "8": {
+      "samples": 1344,
+      "unique": 1296,
+      "repeated": 48,
+      "order_sha256": "57aeb1f1372a2a9e44697c1abddcfb1eb7f6e166ef7672de9cc37a2632224eec"
+    },
+    "9": {
+      "samples": 1344,
+      "unique": 1292,
+      "repeated": 52,
+      "order_sha256": "51ea6ae79c96473d3aedabb0e2382a1c1a906b6c0ab822f83fc45e9a4d6f2066"
+    },
+    "10": {
+      "samples": 1344,
+      "unique": 1295,
+      "repeated": 49,
+      "order_sha256": "511c6daedadea99b182e2447400d44669140034c26a22bb6973c548c419e6f0a"
+    },
+    "11": {
+      "samples": 1344,
+      "unique": 1298,
+      "repeated": 46,
+      "order_sha256": "1b73eda4d969740b755bd60bd51ee225b9334f32418f22ae713ca0a599aa6379"
+    },
+    "12": {
+      "samples": 1344,
+      "unique": 1297,
+      "repeated": 47,
+      "order_sha256": "224b9f94e1d44654bc7650b3e3a8a124e1938b39a3daec43f2ef1a7c9fe77c9c"
+    },
+    "13": {
+      "samples": 1344,
+      "unique": 1293,
+      "repeated": 51,
+      "order_sha256": "cc9fbef571d2731cbdafaf5abdee68db60d4d4ef4a7481c77ef2b4e7c235fab4"
+    },
+    "14": {
+      "samples": 1344,
+      "unique": 1298,
+      "repeated": 46,
+      "order_sha256": "e3b01abd100d05d235180d84c87ea9d87160b9c0f1d1ee1f8a843bd0d42f5501"
+    },
+    "15": {
+      "samples": 1344,
+      "unique": 1292,
+      "repeated": 52,
+      "order_sha256": "216c84219952b4419859d46f61e6aca21332c02468f7620f5857d6b702a7bb97"
+    },
+    "16": {
+      "samples": 1344,
+      "unique": 1299,
+      "repeated": 45,
+      "order_sha256": "fe4e451e8a854b5297ebf77a17b91ffa6f5e1dca9a56a9713f03bc09e87a2c57"
+    },
+    "17": {
+      "samples": 1344,
+      "unique": 1298,
+      "repeated": 46,
+      "order_sha256": "1028bc8c6c230673f5d12d595d97b05c9a19a4e13b6f98c6cf60317c4e75f746"
+    },
+    "18": {
+      "samples": 1344,
+      "unique": 1295,
+      "repeated": 49,
+      "order_sha256": "859c312e8678a0f386022f207c3c103584892ab2396f7f87bebcacee06892c31"
+    },
+    "19": {
+      "samples": 1344,
+      "unique": 1299,
+      "repeated": 45,
+      "order_sha256": "6f8c7fddae874e1081b6221224e8ce1988050446705b8db0d3ef044ed4cd7ffd"
+    },
+    "20": {
+      "samples": 1344,
+      "unique": 1301,
+      "repeated": 43,
+      "order_sha256": "b7c4050e8bbb10661a049bc2578bb6cfffa76da32acab48c0ab793ca81d50629"
+    },
+    "21": {
+      "samples": 1344,
+      "unique": 1297,
+      "repeated": 47,
+      "order_sha256": "9ed894e96903c64938f8c3fa23a63a5c822d10436dae3d285ab7f4665d9b0e0a"
+    },
+    "22": {
+      "samples": 1344,
+      "unique": 1297,
+      "repeated": 47,
+      "order_sha256": "049a0910ec27b1c5a54fca161fdca6b320b10ac1de856812e7a59287f702e898"
+    },
+    "23": {
+      "samples": 1344,
+      "unique": 1293,
+      "repeated": 51,
+      "order_sha256": "79e746fe44a6fbf1b771683db9363c5a16674e0457fba54719ca6b3627c9cd41"
+    },
+    "24": {
+      "samples": 1344,
+      "unique": 1301,
+      "repeated": 43,
+      "order_sha256": "61e2f6edfca54932a29a11c2bfd4ca31575e5d15eab4825a7879f23f8780374d"
+    }
+  },
+  "micro": 8,
+  "accumulate": 2,
+  "effective_batch": 16,
+  "steps_per_epoch": 84,
+  "epochs": 24,
+  "initial_stop": 12,
+  "eval_every": 4,
+  "optimizer": "AdamW fused",
+  "peak_lr": {
+    "dinov3": 5e-06,
+    "detector": 0.00015,
+    "sensors": 0.0003
+  },
+  "clip": 0.1,
+  "weight_decay": 0.0001,
+  "warmup_steps": 84,
+  "flat_through": 12,
+  "cosine_floor": 0.05,
+  "ema": "0.999*(1-exp(-step/300))",
+  "selection": "max official map, tie earlier",
+  "torch": "2.7.1+cu126",
+  "device": "NVIDIA GeForce RTX 3090",
+  "protocol": "dual-v2-1"
+}

@@ -1,0 +1,13 @@
+﻿role,historical_path,bytes,sha256,source_or_stage,evidence
+DEIMv2-L COCO,/root/v2_g28_1219_a/model.safetensors,130596044,c0d0f45fa62b785126db5b40f5530866fecaab2d340cea812d2ba5f0f5646163,https://huggingface.co/Intellindust/DEIMv2_DINOv3_L_COCO/resolve/6ce90ce18c14271c8ce145c35626d9a6544f881b/model.safetensors,manifests/history/G28/B/plan.json
+G28-B,/root/v2_g28_1219_a/B/ema_020.pt,131438361,f91f697538b1f025459d57f4359baa20447e3c6ab1cfb7b97f3ab551d733a696,scripts/stages.sh fold,manifests/history/G28/B/epoch_020.json
+G29-B,/root/v2_g29_1219_a/B/ema_020.pt,131438425,9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d,scripts/stages.sh full,manifests/history/G29/B/epoch_020.json
+G43 fold,/root/v2_g43_1219_a/fold_e5.pt,132075597,6f8b5f39faf6a9159958ca2f7991d844b0e7cdd4386e4c9141d6341eac93b417,scripts/stages.sh crops,manifests/history/G43/run.log
+G43 full,/root/v2_g43_1219_a/full_e5.pt,132075597,36fe5e4ad8a292bbe9232a8b4d872891ceb2b67aaca3f2ae3a9a8268ce57ba31,scripts/stages.sh crops,manifests/history/G43/run.log
+G47,/root/v2_g47_1219_a/val2048_e04.pt,131798425,e27a995d25794cfadf4c9a1af36d1db5a4e8f2df2b0af41b0fa8cf7bb7934762,scripts/stages.sh highres,manifests/history/G47/test_fold04.log
+G83 TestFull,/root/v2_g83_1220_a/TestFull/ema7.pt,131516167,a78704bcc987b23a133d1cb075076d7c2ea67a07676d3cb366528faf83209b61,scripts/stages.sh focus,manifests/history/G83/TestFull/fit.json
+D-FINE-L historical,/root/autodl-tmp/ML_test/checkpoints/dfine_l_obj2coco.pth,126069154,2764d951e1340d86797310d9617df0fe9bb4c7b19a46cecf78700e015c09bd09,https://github.com/Peterande/storage/releases/download/dfinev1.0/dfine_l_obj2coco.pth,manifests/history/F01/transfer.json
+S03 historical,/root/autodl-tmp/ML_test/v2_workspace/pretrained2/dfinel_v2_s2_fast_f0_1217_a/S03/best.pt,127933322,061f22297455b8e3c2cdae9262f0f8d101dea96901d09495e762508d0d7a9d0b,S03 e70 EMA (frozen in priors/dfine_*.npz),manifests/history/S03/best.json
+F01 historical,/root/autodl-tmp/ML_test/v2_workspace/full_runs/full_v2_f01e20_f02_1217_a/F01/epoch_070_ema.pt,127933322,ad3fe10494bc66c1741edc6a726de8f6f694b533336e3d1c769596c0bfb1d308,F01 e70 EMA (frozen in priors/dfine_*.npz),manifests/history/F01/epoch_070_ema.json
+G01 historical,/root/autodl-tmp/ML_test/v2_workspace/dual_runs/g01_v2_f0_1218_a/G01/epoch_008_ema.pt,127933322,654172ff48eff63661e849af391344783fb3b5a76b84e493f36c409de451a339,S03 + G01 e8 (frozen in priors/dfine_*.npz),manifests/history/G01/epoch_008_ema.json
+G07 historical,/root/autodl-tmp/ML_test/v2_workspace/full_runs/g06_g09_v2_1218_a/G07/epoch_008_ema.pt,127915146,ef49f0532d8b11c11a36c118dd1f81090aec93fd0b8304f1048faf02bc2364c9,F01 + G07 e8 (frozen in priors/dfine_*.npz),manifests/history/G07/epoch_008_ema.json

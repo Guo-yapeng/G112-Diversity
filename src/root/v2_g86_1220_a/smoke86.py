@@ -1,0 +1,2 @@
+from focus86 import *
+ns,sets=sources('Hard');x=sets['Route'][:4].copy();v=np.repeat(np.concatenate((x,np.full((4,100,1),.65)),axis=2)[:,None],12,axis=1);r=np.broadcast_to(np.array([0.,0.,1.,1.]),(4,12,4)).copy();v[:,::2,:,1]=v[:,::2,:,1]*.999+.0005;v[:,2:,98,:]=[6,.89,.33,.018,.018,.7,.8];out,stats=compose(x,v,r,True);assert np.any(out['rank']!=x) and np.any(out['loc']!=x);print(stats['focus']);print('test passes',flush=True)

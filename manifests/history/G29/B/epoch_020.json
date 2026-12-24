@@ -1,0 +1,40 @@
+{
+  "epoch": 20,
+  "step": 2500,
+  "samples": 2000,
+  "boxes": 13951,
+  "seconds": 203.858,
+  "actual_order": "b59d7390073bbf304e37bc9af28442440c8af8a1f35b120e89c4c8b548407980",
+  "images_sec": 9.810739181554805,
+  "loss": 20.216958263397217,
+  "grad": 31.581960052490235,
+  "lr": {
+    "dinov3": 1.4375000000000006e-06,
+    "detector": 4.312500000000001e-05,
+    "sensors": 8.625000000000002e-05
+  },
+  "sampling": {
+    "samples": 2000,
+    "unique": 1936,
+    "repeated": 64,
+    "offset_epoch": 20,
+    "target_before": 159,
+    "target": 159,
+    "reassigned": 0,
+    "coverage_swaps": 0,
+    "groups": 837,
+    "covered": 2000,
+    "order_sha256": "6d35560edd7096cbd47958bb3a33f3efa90dddcbf5de05f1086776fac75bbec2"
+  },
+  "peak": 17.82780361175537,
+  "last_sha256": "fe40da7e11547c2cdad336b634b3d7943a2489dbd85d4a4a671449b07f50a6ab",
+  "covered": 2000,
+  "finished": "2026-12-19T10:42:37+08:00",
+  "wall_seconds": 206.374,
+  "ema": {
+    "epoch": 20,
+    "step": 2500,
+    "file": "ema_020.pt",
+    "sha256": "9d2726bea20d33dc86adffbb31e58ffb1ac968bf71174a01b8bd3ae646fa112d"
+  }
+}
